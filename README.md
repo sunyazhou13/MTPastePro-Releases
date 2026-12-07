@@ -6,30 +6,30 @@
 
 ## 下载
 
-**[下载最新版 PastePro-1.0.2.dmg](https://github.com/sunyazhou13/MTPastePro-Releases/releases/latest/download/PastePro-1.0.2.dmg)**
+**[下载最新版 PastePro-1.0.3.dmg](https://github.com/sunyazhou13/MTPastePro-Releases/releases/latest/download/PastePro-1.0.3.dmg)**
 
 也可以到 [Releases 页面](https://github.com/sunyazhou13/MTPastePro-Releases/releases) 查看所有版本与完整发布说明。
 
 | 项 | 值 |
 |---|---|
-| 版本 | 1.0.2 (build 5) |
+| 版本 | 1.0.3 (build 6) |
 | 系统要求 | macOS 14.0 (Sonoma) 或更高，Apple Silicon / Intel（Universal 2） |
-| 文件大小 | 8,178,688 B ≈ 7.8 MB |
-| SHA-256 | `7199e3e1c1291b87de5ae6263968e481e5e5dcb91e14a0285f3c94567477a55f` |
+| 文件大小 | 8,294,912 B ≈ 7.9 MB |
+| SHA-256 | `b3d39322ed6838d7918a03420fd13716a40baaa53d71abd7f89583e5b6a79bda` |
 
-> **v1.0.2（2026-11-06）**：修掉唤起面板时「从上次位置滑回第一个卡片」的滚动动画，
-> 现在每次打开都是数据就绪、直接从第一张开始；1.0.1 的卡片流翻页与删除补位优化一并保留。
-> 完整说明见 [v1.0.2 Release 正文](https://github.com/sunyazhou13/MTPastePro-Releases/releases/tag/v1.0.2)。
+> **v1.0.3（2026-12-07）**：悬停阴影三选一预设（经典黑 / 命格金 / 自定义）、三层梯度光晕、
+> 光照渐变加密，并修掉取色器污染设置的问题；1.0.2 的唤起面板零滚动等优化一并保留。
+> 完整说明见 [v1.0.3 Release 正文](https://github.com/sunyazhou13/MTPastePro-Releases/releases/tag/v1.0.3)。
 > Windows / Linux Electron 版 0.1.0 未变动，安装包仍挂在 v1.0.0 下。
 
 ## 🖥 Windows / Linux（实验性）
 
 另有一套 **Electron 跨平台版 0.1.0**，由独立项目 `MTPasteProUniform` 构建，目标是三平台 UI / 交互一致。
-⚠️ 它与上面的 macOS 原生版 **1.0.2 不是同一套实现**：采用 Electron + JSON 存储，
+⚠️ 它与上面的 macOS 原生版 **1.0.3 不是同一套实现**：采用 Electron + JSON 存储，
 **暂不含** SQLCipher 加密、WCDB / MMKV、图钉板等能力，功能仍在迭代。
 安装包仍挂在 [v1.0.0](https://github.com/sunyazhou13/MTPastePro-Releases/releases/tag/v1.0.0) 下，链接不变。
 
-完整说明与 SHA-256 见 [v1.0.2 Release 正文](https://github.com/sunyazhou13/MTPastePro-Releases/releases/tag/v1.0.2)。
+完整说明与 SHA-256 见 [v1.0.3 Release 正文](https://github.com/sunyazhou13/MTPastePro-Releases/releases/tag/v1.0.3)。
 
 | 平台 | 下载 |
 |:---|:---|
