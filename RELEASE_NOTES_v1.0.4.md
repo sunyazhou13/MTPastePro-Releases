@@ -72,7 +72,7 @@
 | Linux x86_64 | [AppImage](https://github.com/sunyazhou13/MTPastePro-Releases/releases/download/v1.0.4/PastePro-0.1.1-linux-x86_64.AppImage)（`chmod +x` 后直接运行） | 129.6 MB |
 | Linux x86_64 | [Debian / Ubuntu `.deb`](https://github.com/sunyazhou13/MTPastePro-Releases/releases/download/v1.0.4/PastePro-0.1.1-linux-amd64.deb) | 104.7 MB |
 | Linux arm64 | [AppImage](https://github.com/sunyazhou13/MTPastePro-Releases/releases/download/v1.0.4/PastePro-0.1.1-linux-arm64.AppImage) | 130.9 MB |
-| Linux arm64 | [`.deb`](https://github.com/sunyazhou13/MTPastePro-Releases/releases/download/v1.0.4/PastePro-0.1.1-linux-arm64.deb)（RK3576 / Debian 13 开发板已实测） | 99.5 MB |
+| Linux arm64 | [`.deb`](https://github.com/sunyazhou13/MTPastePro-Releases/releases/download/v1.0.4/PastePro-0.1.1-linux-arm64.deb)（RK3576 / Debian 13 开发板已实测） | 123.3 MB |
 
 **Linux 使用提示**：「选中即粘贴」会按 `xdotool` → 内置 `x11-inject.py`（python3 + libXtst，零安装）→
 `wtype` → `ydotool` 依次探测；X11 下剪贴板写入还有内置 `clip-set.py` 兜底，解决 Chromium 失焦后
@@ -121,8 +121,8 @@
 284b2300f8ea8b2899990af5358c29ed82103685947aca75301fe6affd7e8d77  PastePro-0.1.1-win-x64.zip
 5a505c0146855b1a74a53f96fd7194bb69359560896bd54e4068bb521b825e41  PastePro-0.1.1-linux-x86_64.AppImage
 1be006fa7245b41f519e4704ca88dddc8bd6760267246e51f5d6f0be5ed5b40e  PastePro-0.1.1-linux-amd64.deb
-37bf995e3aa5072db5aec2d6cf205b9dc41e3b55686267d8fc9ef8aed8cf9ecb  PastePro-0.1.1-linux-arm64.AppImage
-66e6895ba3ba1111072402ca1fa590f0be87e3c3d5d10921fc3856ad15db8438  PastePro-0.1.1-linux-arm64.deb
+a96a5001fab01d58840495818882384d11a91642fe0a86a693b19e747be90cfc  PastePro-0.1.1-linux-arm64.AppImage
+86bbe86f76c3794829aef7f242df6ae6bd0e0f9733017ecccb40ff1e1f1b26a5  PastePro-0.1.1-linux-arm64.deb
 ```
 
 ---
